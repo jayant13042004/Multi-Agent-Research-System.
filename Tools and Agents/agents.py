@@ -11,14 +11,14 @@ load_dotenv()
 llm = ChatGroq(model="openai/gpt-oss-120b")
 
 # 1st agent (search agent)
-def search_agent():
+def build_search_agent():
     return create_agent(
         model=llm,
         tools=[web_search]
     )
     
 # 2nd agent (reader agent)
-def reader_agent():
+def build_reader_agent():
     return create_agent(
         model=llm,
         tools=[scrape_url]
