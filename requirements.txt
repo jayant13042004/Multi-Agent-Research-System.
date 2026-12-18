@@ -2,6 +2,9 @@
 langchain>=1.0.0
 langchain-groq
 
+# llm
+groq
+
 # Web search and URL retrieval
 tavily-python
 

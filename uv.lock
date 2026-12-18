@@ -644,6 +644,7 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "beautifulsoup4" },
+    { name = "groq" },
     { name = "langchain" },
     { name = "langchain-groq" },
     { name = "lxml" },
@@ -657,6 +658,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "beautifulsoup4", specifier = ">=4.15.0" },
+    { name = "groq", specifier = ">=1.7.0" },
     { name = "langchain", specifier = ">=1.0.0" },
     { name = "langchain-groq", specifier = ">=1.2.1" },
     { name = "lxml", specifier = ">=6.2.1" },
