@@ -99,6 +99,9 @@ uv run streamlit run app.py
 
 The application will open in your browser.
 
+### Live Working Link
+[Link]https://multi-agent-research-system-ggnqrcswp6m7sujgtapppku.streamlit.app/
+
 ## 🎯 Objective
 
 The objective of this project is to explore multi-agent AI systems by building a research workflow in which specialized agents collaborate to search, retrieve, analyze, generate, and evaluate information.
