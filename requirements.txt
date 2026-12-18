@@ -21,3 +21,6 @@ pydantic>=2.0.0
 
 # rich for good print
 rich
+
+# streamlit for ui
+streamlit
