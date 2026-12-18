@@ -1,0 +1,17 @@
+# LLM and agent creation
+langchain>=1.0.0
+langchain-groq
+
+# Web search and URL retrieval
+tavily-python
+
+# Web scraping and news extraction
+beautifulsoup4
+requests
+lxml
+
+# Environment variables and API keys
+python-dotenv
+
+# Structured output and data validation
+pydantic>=2.0.0

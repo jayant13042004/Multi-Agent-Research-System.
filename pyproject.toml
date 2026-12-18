@@ -7,7 +7,16 @@ authors = [
     { name = "jayant13042004", email = "jayantvjagtap2004@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "langchain>=1.0.0",
+    "langchain-groq>=1.2.1",
+    "lxml>=6.2.1",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "tavily-python>=0.8.5",
+]
 
 [project.scripts]
 multi-agent-research-system = "multi_agent_research_system:main"
