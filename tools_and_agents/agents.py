@@ -4,11 +4,15 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 from tools_and_agents.tools import web_search, scrape_url
 from dotenv import load_dotenv
+import os
 
 load_dotenv()
 
 # llm
-llm = ChatGroq(model="openai/gpt-oss-120b")
+llm = ChatGroq(
+    model="openai/gpt-oss-120b",
+    groq_api_key=os.getenv("GROQ_API_KEY")
+)
 
 # 1st agent (search agent)
 def build_search_agent():

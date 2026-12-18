@@ -4,10 +4,11 @@ from bs4 import BeautifulSoup
 from tavily import TavilyClient
 from rich import print
 from dotenv import load_dotenv
+import os
 
 load_dotenv()
 
-tavily = TavilyClient()
+tavily = TavilyClient(api_key=os.getenv("TAVILY_API_KEY"))
 
 @tool
 def web_search(query: str) -> str:
